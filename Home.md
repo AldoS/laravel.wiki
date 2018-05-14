@@ -10,11 +10,11 @@ Welcome to the laravel wiki!
    * "php artisan db:seed" this command will create fake data for properties table
    * "php artisan serve" we are ready to go!
 # Some details about the tables
-## Table Properties
+## Properties
 Our properties will be saved here with Name, Description, Address and Image url.
-## Table Availabilities:
+## Availabilities:
 In this table we should declare general availability of the property for example: 2018-01-01 - 2018-10-25
 This example means that this property will open for reservations in these dates.
-## Table Reservations:
+## Reservations:
 This table will keep our reservations with Start Date - End Date and the Property Id. We of course can delete our reservation by its ID.
 
