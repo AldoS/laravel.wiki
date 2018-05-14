@@ -11,7 +11,7 @@ Welcome to the laravel wiki!
    * "php artisan serve" we are ready to go!
 # Some details about the tables
 ## Table Properties
-Our properties will be saved here with Name, Description, Address and Image url
+Our properties will be saved here with Name, Description, Address and Image url.
 ## Table Availabilities:
 In this table we should declare general availability of the property for example: 2018-01-01 - 2018-10-25
 This example means that this property will open for reservations in these dates.
