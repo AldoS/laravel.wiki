@@ -18,6 +18,7 @@ for example: Between 15 April - 25 April.
 If a property (id:1) is available 10-17th April then the service will return dates available for property (id:1) --> 
 
 available_from : 2018-04-15
+
 available_to : 2018-04-17
 ## Availabilities:
 In this table we should declare general availability of the property.
