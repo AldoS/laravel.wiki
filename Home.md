@@ -21,6 +21,7 @@ available_to : 2018-04-17
 In this table we should declare general availability of the property
 for example: 2018-01-01 - 2018-10-25
 This example means that this property will open for reservations in these dates.
+Property should exist, otherwise we cannot create availability!
 If no availability is declared for a property then reservations are not allowed.
 ## Reservations:
 This table will keep our reservations with Start Date - End Date and the Property Id. We of course can delete our reservation by its ID.
